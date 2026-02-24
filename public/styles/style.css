@@ -1,0 +1,65 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body,html{
+    font-family: 'Abril Fatface', cursive;
+    height: 100%;
+}
+section{
+    background-color: rgb(232, 232, 232);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 100%;
+}
+.BackgroundImg{
+    background-color: rgb(232, 232, 232);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 100%;
+    filter: blur(1.5px);
+}
+.MainSection
+{
+        border-radius: 10px;
+        transform: translate(-50%,-50%);
+        z-index: 5;
+        background-color: rgba(0, 0, 0, 0.3);
+        /* border-color: ; */
+        border: 8px solid rgb(255, 255, 255);
+        background-color: #04003f;
+}
+.MainSection .OptionQ .answer input:checked + label {
+    color: #0075ff;
+  }
+
+  .Proc{
+    width: 400px;
+    background-color: rgb(141, 141, 141);
+    height: 22px;
+    }
+    
+    .progress{
+    background-color: #2196f3;
+    height: 22px;
+    width: 40px;
+    display: block;
+    transition: 0.5s;
+    }
+    .counter{
+    display: block;
+    text-align: right;
+    font-size: 12px;
+    padding: 5px;
+    }
+    .zero{
+        font-weight: bold;
+        color: red;
+    }
+    .zeroProg{
+        background-color: red;
+    }
+ 

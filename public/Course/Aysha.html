@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <script src="https://cdn.tailwindcss.com"></script>
+      <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+      <script src="./appAysha.js" ></script>
+    <title>Course List - Aysha</title>
+</head>
+<body>
+  <!--Code for nav of the Dashbord-->
+<nav class="bg-gray-800 py-5 relative">
+    <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+      <div class="relative flex h-16 items-center justify-between">
+        <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+          <!-- Mobile menu button-->
+          <button id="btn" type="button" class="inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white" aria-controls="mobile-menu" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="block h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <svg class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
+          <div class="flex flex-shrink-0 items-center">
+            <img class="block ml-0 h-8 w-auto lg:hidden" src="../images/auth-decoration.png" alt="Your Company">
+            <img class="hidden h-8 w-auto lg:block" src="../images/auth-decoration.png" alt="Your Company">
+          </div>
+          <div class="hidden sm:ml-6 sm:block">
+         <div  class="flex space-x-8">
+              <a href="../daspord.html" class="bg-gray-900 text-white rounded-md px-3 py-2 text-[17px] font-medium" aria-current="page">Dashboard</a>
+              <img id="bCourse" class="h-4 w-4  mt-3" id="list"  fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" src="../images/chevron-down-solid.svg" alt="">
+  
+              <a href="../AyshaVolidis/Aysha.html" class="text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2 text-[18px] font-medium">Course</a>
+              <div  id="Course"  class="absolute  hidden  left-[170px] z-10 mt-10 w-32 origin-top-right rounded-md bg-white py-1 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none" role="menu" aria-orientation="vertical" aria-labelledby="user-menu-button" tabindex="-1">
+                <!-- Active: "bg-gray-100", Not Active: "" -->
+                <!-- <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="user-menu-item-0">Your Profile</a> -->
+                <a href="../AyshaVolidis/Aysha.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Coures List</a>
+                <a href="../Sojod/sojod.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Add Course</a>
+                <a href="../Haifa/index.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Edit Course</a>
+              </div>
+              <img id="bQuestion"  class="h-4 w-4  mt-3 " id=""  fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" src="../images/chevron-down-solid.svg" alt="">
+  
+              <a href="../Rola/index.html" class="text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2  text-[18px]  font-medium">Question</a>
+              <div id="Question" class="absolute  hidden left-[330px] z-10 mt-10 w-32 origin-top-right rounded-md bg-white py-1 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none" role="menu" aria-orientation="vertical" aria-labelledby="user-menu-button" tabindex="-1">
+                <a href="../Rola/index.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Question List</a>
+                <a href="../Alshimaa/addQ.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Add Question</a>
+                <a href="../Sara/EditQuestion.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Edit Question</a>
+              </div>
+  
+              <a href="../Rana/Start.html" class="text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2  text-[17px]  font-medium">Quiz</a>
+              <a href="#" class="text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2  text-[17px]  font-medium">Help</a>
+              <a href="#" class="text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2  text-[17px]  font-medium">Messages</a>
+              <a href="#" class="text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2  text-[17px]  font-medium">setting</a>
+           
+  
+          </div>
+        </div>
+        <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+            <div class="relative ml-[100px] ">
+                <div class=" inline-block">
+                  <button type="button" class="flex rounded-full bg-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800" id="user-menu-button" aria-expanded="false" aria-haspopup="true">
+                    <span class="sr-only">Open user menu</span>
+                    <img class="h-8 w-8   rounded-full " src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="">
+                  </button>
+                </div>
+          <button type="button" class="inline-block rounded-full bg-gray-800 p-1 text-gray-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800">
+            <span class="sr-only">View notifications</span>
+            <img  class="h-7 w-7 bg-white rounded-full p-1" id="list"  fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" src="../images/chevron-down-solid.svg" alt="">
+          </button>
+          <!-- Profile dropdown -->
+            <!-- ---------------------------------------------------- -->
+            <div id="d"  class="absolute  hidden right-0 z-10 mt-2 w-48 origin-top-right rounded-md bg-white py-1 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none" role="menu" aria-orientation="vertical" aria-labelledby="user-menu-button" tabindex="-1">
+              <!-- Active: "bg-gray-100", Not Active: "" -->
+              <!-- <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="user-menu-item-0">Your Profile</a> -->
+              <p id="nn" class="text-sm ml-2"></p>
+              <hr>
+              <a href="../daspord.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="user-menu-item-2">Sign out</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="user-menu-item-1">Settings</a>
+            </div>
+            <!-- -------------------------------------------------- -->
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Mobile menu, show/hide based on menu state. -->
+    <div class="sm:hidden" id="mobile-menu">
+      <div id="listh" class="hidden px-2 pb-3 pt-2">
+        <a href="../daspord.html" class="block bg-gray-900 text-white rounded-md px-3 py-2 text-[17px] font-medium" aria-current="page">Dashboard</a>
+        <img id="bCourse2" class="inline-block  h-4 w-4 top-[147px] left-2 absolute" id="list"  fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" src="../images/chevron-down-solid.svg" alt="">
+  
+        <a href="../AyshaVolidis/Aysha.html" class="block relative text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2 text-[18px] font-medium">Course</a>
+        <div  id="Course2"  class="absolute hidden   left-[20px] z-10 mt-1 w-32 origin-top-right rounded-md bg-white py-1 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none" role="menu" aria-orientation="vertical" aria-labelledby="user-menu-button" tabindex="-1">
+          <!-- Active: "bg-gray-100", Not Active: "" -->
+          <!-- <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="user-menu-item-0">Your Profile</a> -->
+          <a href="../AyshaVolidis/Aysha.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Coures List</a>
+          <a href="../Sojod/sojod.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Add Course</a>
+          <a href="../Haifa/index.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Edit Course</a>
+        </div>
+        <img id="bQuestion2"  class="h-4 w-4 absolute inline-block left-2   mt-1" id=""  fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" src="../images/chevron-down-solid.svg" alt="">
+  
+        <a href="#" class="text-white relative hover:bg-gray-700 hover:text-white rounded-md px-3 py-2  text-[18px]  font-medium">Question</a>
+        <div id="Question2" class="absolute  hidden left-[20px] z-10 mt-1 w-32 origin-top-right rounded-md bg-white py-1 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none" role="menu" aria-orientation="vertical" aria-labelledby="user-menu-button" tabindex="-1">
+          <a href="../Rola/index.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Question List</a>
+          <a href="../Alshimaa/addQ.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Add Question</a>
+          <a href="../Sara/EditQuestion.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-500" role="menuitem" tabindex="-1" id="">Edit Question</a>
+        </div>
+  
+        <a href="../Rana/Start.html" class="block  text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2  text-[17px]  font-medium " >Quiz</a>
+        <a href="#" class="block  text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2  text-[17px]  font-medium"> Help</a>
+        <a href="#" class="block  text-white hover:bg-gray-700 hover:text-white rounded-md px-3 py-2  text-[17px]  font-medium">Messages</a>
+     
+  
+  
+      </div>
+    </div>
+  </nav>
+      <!-- <button id="log" class="absolute  right-28 top-9 bg-white rounded-lg  hover:bg-gray-800 hover:text-white tex-[17px] px-3 py-1 font-bold text-gray-800">
+        <a href="../loginnour.html">Log in</a>
+      </button> -->
+
+    <div class=" w-[60%] mx-auto flex">
+        <div class="flex justify-between  items-baseline mt-[5%]">
+            <button class="bg-red-800 py-[12px] px-[13px]   rounded-full fill-white text-center ">
+                <a href="../Sojod/sojod.html" class="fill-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-[14px]" viewBox="0 0 448 512"><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/></svg> 
+            </a>
+            </button>
+            
+
+            <button onclick="refresh()" class="bg-red-800 p-[12.5px] mx-2  rounded-full text-center ">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="w-[15px] fill-white"><path d="M105.1 202.6c7.7-21.8 20.2-42.3 37.8-59.8c62.5-62.5 163.8-62.5 226.3 0L386.3 160H336c-17.7 0-32 14.3-32 32s14.3 32 32 32H463.5c0 0 0 0 0 0h.4c17.7 0 32-14.3 32-32V64c0-17.7-14.3-32-32-32s-32 14.3-32 32v51.2L414.4 97.6c-87.5-87.5-229.3-87.5-316.8 0C73.2 122 55.6 150.7 44.8 181.4c-5.9 16.7 2.9 34.9 19.5 40.8s34.9-2.9 40.8-19.5zM39 289.3c-5 1.5-9.8 4.2-13.7 8.2c-4 4-6.7 8.8-8.1 14c-.3 1.2-.6 2.5-.8 3.8c-.3 1.7-.4 3.4-.4 5.1V448c0 17.7 14.3 32 32 32s32-14.3 32-32V396.9l17.6 17.5 0 0c87.5 87.4 229.3 87.4 316.7 0c24.4-24.4 42.1-53.1 52.9-83.7c5.9-16.7-2.9-34.9-19.5-40.8s-34.9 2.9-40.8 19.5c-7.7 21.8-20.2 42.3-37.8 59.8c-62.5 62.5-163.8 62.5-226.3 0l-.1-.1L125.6 352H176c17.7 0 32-14.3 32-32s-14.3-32-32-32H48.4c-1.6 0-3.2 .1-4.8 .3s-3.1 .5-4.6 1z"/></svg>
+            </button>
+
+            <button onclick="deleteC()" id="clears" type="reset" class="bg-red-800 py-[13px] px-[12px]  rounded-full text-center ">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class="w-[15px] fill-white"><path d="M566.6 54.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192-34.7-34.7c-4.2-4.2-10-6.6-16-6.6c-12.5 0-22.6 10.1-22.6 22.6v29.1L364.3 320h29.1c12.5 0 22.6-10.1 22.6-22.6c0-6-2.4-11.8-6.6-16l-34.7-34.7 192-192zM341.1 353.4L222.6 234.9c-42.7-3.7-85.2 11.7-115.8 42.3l-8 8C76.5 307.5 64 337.7 64 369.2c0 6.8 7.1 11.2 13.2 8.2l51.1-25.5c5-2.5 9.5 4.1 5.4 7.9L7.3 473.4C2.7 477.6 0 483.6 0 489.9C0 502.1 9.9 512 22.1 512l173.3 0c38.8 0 75.9-15.4 103.4-42.8c30.6-30.6 45.9-73.1 42.3-115.8z"/></svg>
+            </button>
+        </div>
+
+        <form class="flex items-center mx-[20%] justify-center mt-[5%]">   
+            <label for="simple-search" class="sr-only">Search</label>
+            <div class="relative  ">
+                <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                    <svg aria-hidden="true" class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"></path></svg>
+                </div>
+                <input  type="text" id="simple-search" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full pl-10 p-2.5  dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="Search" required>
+            </div>
+            <button type="submit" class="p-2.5 ml-2 text-sm font-medium text-white bg-blue-700 rounded-lg border border-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                <span class="sr-only">Search Title</span>
+            </button>
+        </form>
+
+    </div>
+    
+   
+
+
+    <div class="relative w-[80%] mt-[5%] m-[10%] overflow-x-auto shadow-md sm:rounded-lg">
+
+
+    <table  class="w-full    text-sm text-left text-gray-500 dark:text-gray-400">
+        <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
+            <tr>
+                <th scope="col" class="pl-8 py-3 text-blue-600 dark:text-blue-500 text-left">
+                    Action
+                </th>
+
+                <th scope="col" class="px-6 py-3 text-blue-600 dark:text-blue-500">
+                    ID
+                </th>
+                <th scope="col" class="px-6 py-3 text-blue-600 dark:text-blue-500">
+                    Title
+                </th>
+                <th scope="col" class="px-6 py-3 text-blue-600 dark:text-blue-500">
+                    Userid
+                </th>
+                <th scope="col" class="px-6 py-3 text-blue-600 dark:text-blue-500">
+                    Createdon
+                </th>
+
+                 <th scope="col" class="px-6 py-3 text-blue-600 dark:text-blue-500">
+                    Credit
+                </th>
+              
+            </tr>
+        </thead>
+
+        <tbody id="tablebody">
+            <tr id="tr1" class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
+
+                <th  class="  font-medium   text-gray-900  dark:text-white">
+                    <div class="flex justify-around w-[80%] items-center">
+                        <a href="" class="bg-red-800 py-[12.2px] px-[12.8px] rounded-full fill-white text-center ">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-[13px] "><path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/></svg>
+                        </a>
+
+                        <a href="" class="bg-red-800 p-3 rounded-full text-center ">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="fill-white w-[15px]" viewBox="0 0 512 512"><path d="M362.7 19.3L314.3 67.7 444.3 197.7l48.4-48.4c25-25 25-65.5 0-90.5L453.3 19.3c-25-25-65.5-25-90.5 0zm-71 71L58.6 323.5c-10.4 10.4-18 23.3-22.2 37.4L1 481.2C-1.5 489.7 .8 498.8 7 505s15.3 8.5 23.7 6.1l120.3-35.4c14.1-4.2 27-11.8 37.4-22.2L421.7 220.3 291.7 90.3z"/></svg>
+                        </a>
+                    </div>
+                    
+                </th>
+                <th scope="row" class=" px-6 py-4 font-medium whitespace-nowrap  text-gray-900  dark:text-white">
+                    Apple MacBook Pro 17"
+                </th>
+                <td class="px-6 py-4  text-gray-900 font-medium dark:text-white">
+                    Silver
+                </td>
+                <td class="px-6 py-4  text-gray-900 font-medium dark:text-white">
+                    Laptop
+                </td>
+                <td class="px-6 py-4  text-gray-900 font-medium dark:text-white">
+                    $2999
+                </td>
+                <td class=" py-4 px-7 text-leftv font-medium  text-gray-900  dark:text-white">
+                    100
+                </td>
+            </tr>
+
+
+
+
+            <!-- <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
+
+                <th  class="  font-medium   text-gray-900  dark:text-white">
+                    <div class="flex justify-around w-[80%] items-center">
+                        <a href="" class="bg-red-800 py-[12.2px] px-[12.8px] rounded-full fill-white text-center ">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-[13px] "><path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/></svg>
+                        </a>
+
+                        <a href="" class="bg-red-800 p-3 rounded-full text-center ">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="fill-white w-[15px]" viewBox="0 0 512 512"><path d="M362.7 19.3L314.3 67.7 444.3 197.7l48.4-48.4c25-25 25-65.5 0-90.5L453.3 19.3c-25-25-65.5-25-90.5 0zm-71 71L58.6 323.5c-10.4 10.4-18 23.3-22.2 37.4L1 481.2C-1.5 489.7 .8 498.8 7 505s15.3 8.5 23.7 6.1l120.3-35.4c14.1-4.2 27-11.8 37.4-22.2L421.7 220.3 291.7 90.3z"/></svg>                        </a>
+                    </div>
+                
+                    
+                </th>
+                <th scope="row" class=" px-6 py-4 font-medium whitespace-nowrap  text-gray-900  dark:text-white">
+                    Apple MacBook Pro 17"
+                </th>
+                <td class="px-6 py-4  text-gray-900 font-medium dark:text-white">
+                    Silver
+                </td>
+                <td class="px-6 py-4  text-gray-900 font-medium dark:text-white">
+                    Laptop
+                </td>
+                <td class="px-6 py-4  text-gray-900 font-medium dark:text-white">
+                    $2999
+                </td>
+                <td class=" py-4 px-7 text-leftv font-medium  text-gray-900  dark:text-white">
+                    100
+                </td>
+            </tr> -->
+
+
+
+
+            <!-- <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
+                <th  class="  font-medium   text-gray-900  dark:text-white">
+                    <div class="flex justify-around w-[80%] items-center">
+                        <a href="" class="bg-red-800 py-[12.2px] px-[12.8px] rounded-full fill-white text-center ">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-[13px] "><path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/></svg>
+                        </a>
+
+                        <a href="" class="bg-red-800 p-3 rounded-full text-center ">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="fill-white w-[15px]" viewBox="0 0 512 512"><path d="M362.7 19.3L314.3 67.7 444.3 197.7l48.4-48.4c25-25 25-65.5 0-90.5L453.3 19.3c-25-25-65.5-25-90.5 0zm-71 71L58.6 323.5c-10.4 10.4-18 23.3-22.2 37.4L1 481.2C-1.5 489.7 .8 498.8 7 505s15.3 8.5 23.7 6.1l120.3-35.4c14.1-4.2 27-11.8 37.4-22.2L421.7 220.3 291.7 90.3z"/></svg>                        </a>
+                    </div>
+                    
+                </th>
+                <th scope="row" class=" px-6 py-4 font-medium whitespace-nowrap  text-gray-900  dark:text-white">
+                    Apple MacBook Pro 17"
+                </th>
+                <td class="px-6 py-4  text-gray-900 font-medium dark:text-white">
+                    Silver
+                </td>
+                <td class="px-6 py-4  text-gray-900 font-medium dark:text-white">
+                    Laptop
+                </td>
+                <td class="px-6 py-4  text-gray-900 font-medium dark:text-white">
+                    $2999
+                </td>
+                <td class=" py-4 px-7 text-leftv font-medium  text-gray-900  dark:text-white">
+                    100
+                </td>
+            </tr> -->
+        </tbody>
+    </table>
+
+    <div id="pdiv" class="py-5 text-right mr-5  text-base">
+        <p>Dispalying 1 to 10 of 165 items (filtered from 165 total enteris)</p>
+    </div>
+</div>
+
+<!--Script fpr the dashbord-->
+<script>
+    let lst=document.getElementById('list')
+   lst.addEventListener('click',function(){
+      document.getElementById('d').classList.toggle('hidden')
+      document.getElementById('Question').classList.add('hidden')
+      document.getElementById('Course').classList.add('hidden')
+   
+   })
+   
+   
+   
+   let Coures=document.getElementById('bCourse')
+   Coures.addEventListener('click',function(){
+       document.getElementById('Course').classList.toggle('hidden')
+       document.getElementById('Question').classList.add('hidden')
+      document.getElementById('d').classList.add('hidden')
+   
+     
+   })
+   
+   let Question=document.getElementById('bQuestion')
+   Question.addEventListener('click',function(){
+       document.getElementById('Question').classList.toggle('hidden')
+       document.getElementById('Course').classList.add('hidden')
+      document.getElementById('d').classList.add('hidden')
+   
+   
+     
+   })
+   
+   
+   let nour=document.getElementById('btn')
+   nour.addEventListener('click',function(){
+   document.getElementById('listh').classList.toggle('hidden')
+   })
+   
+//    window.onload=()=>{
+   const l=localStorage.getItem('login')
+   window.nn.innerHTML=l
+//    let out=document.getElementById('user-menu-item-2')
+//    out.addEventListener('click',function(){
+//    document.getElementById('d').classList.add('hidden')
+//    // document.getElementById('log').classList.remove('hidden')
+//    window.location="./daspord.html"
+//    localStorage.clear()
+//    })
+//    }
+   
+   // -------------------------------------------------java moblie
+   let Coures2=document.getElementById('bCourse2')
+   Coures2.addEventListener('click',function(){
+       document.getElementById('Course2').classList.toggle('hidden')
+       document.getElementById('Question2').classList.add('hidden')
+   
+     
+   
+   })
+   let Question2=document.getElementById('bQuestion2')
+   Question2.addEventListener('click',function(){
+     document.getElementById('Course2').classList.add('hidden')
+       document.getElementById('Question2').classList.toggle('hidden')
+   
+   
+   })
+   
+   </script>
+</body>
+</html>
